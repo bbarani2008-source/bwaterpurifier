@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certification Quiz | Water Purifier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand"><img src="logo.png" alt="Water Purifier Logo"></a>
+    <nav>
+      <a href="index.html" class="">Home</a>
+      <a href="courses.html" class="">Courses</a>
+      <a href="manuals.html" class="">Manuals</a>
+      <a href="certification.html" class="active">Certification</a>
+      <a href="contact.html" class="">Enroll</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h1 class="section-title">Technician Self-Assessment Quiz</h1>
+    <p class="section-sub">Score 4 out of 5 or higher to pass the practice certification check (runs 100% locally in your browser).</p>
+
+    <form id="quizForm">
+      <div class="quiz-q">
+        <p>1. Which filter stage removes large suspended particles like rust, sand, and silt first?</p>
+        <label><input type="radio" name="q1" value="a"> Post-Carbon Filter</label>
+        <label><input type="radio" name="q1" value="b"> Sediment Pre-Filter</label>
+        <label><input type="radio" name="q1" value="c"> Alkaline Mineralizer</label>
+      </div>
+
+      <div class="quiz-q">
+        <p>2. What is the ideal target TDS range (in ppm) for balanced, great-tasting drinking water?</p>
+        <label><input type="radio" name="q2" value="a"> 50 &ndash; 150 ppm</label>
+        <label><input type="radio" name="q2" value="b"> 450 &ndash; 600 ppm</label>
+        <label><input type="radio" name="q2" value="c"> 800 &ndash; 1,000 ppm</label>
+      </div>
+
+      <div class="quiz-q">
+        <p>3. What component stops reject water from flowing to the drain when the purifier turns off?</p>
+        <label><input type="radio" name="q3" value="a"> Sediment Housing</label>
+        <label><input type="radio" name="q3" value="b"> Solenoid Valve (SV)</label>
+        <label><input type="radio" name="q3" value="c"> Quartz Sleeve</label>
+      </div>
+
+      <div class="quiz-q">
+        <p>4. What is the most common cause of a sudden spike in purified output TDS?</p>
+        <label><input type="radio" name="q4" value="a"> Unplugged UV LED</label>
+        <label><input type="radio" name="q4" value="b"> Damaged RO membrane O-ring or ruptured membrane</label>
+        <label><input type="radio" name="q4" value="c"> Clean pre-filter</label>
+      </div>
+
+      <div class="quiz-q">
+        <p>5. Why does the system run an automated membrane flush cycle?</p>
+        <label><input type="radio" name="q5" value="a"> To heat the storage tank</label>
+        <label><input type="radio" name="q5" value="b"> To clear mineral scale buildup and extend RO membrane life</label>
+        <label><input type="radio" name="q5" value="c"> To increase chlorine levels</label>
+      </div>
+
+      <button type="button" class="btn" onclick="gradeQuiz()">Submit Assessment</button>
+    </form>
+
+    <div id="quizResult" class="alert"></div>
+  </main>
+  <footer>
+    <p><strong>Water Purifier Technician Training Academy</strong> &mdash; Pure Water, Pure Life.</p>
+    <p style="margin-top:6px;">Static HTML5 Training Portal &bull; No Database Required</p>
+  </footer>
+  <script>
+    function gradeQuiz() {
+      const answers = { q1: 'b', q2: 'a', q3: 'b', q4: 'b', q5: 'b' };
+      let score = 0;
+      for (let key in answers) {
+        const selected = document.querySelector(`input[name="${key}"]:checked`);
+        if (selected && selected.value === answers[key]) score++;
+      }
+      const box = document.getElementById('quizResult');
+      box.style.display = 'block';
+      if (score >= 4) {
+        box.className = 'alert alert-success';
+        box.textContent = `Congratulations! You scored ${score}/5 and passed the Water Purifier Technician Practice Assessment.`;
+      } else {
+        box.className = 'alert alert-warn';
+        box.textContent = `You scored ${score}/5. Review the Manuals page and try again (4/5 required to pass).`;
+      }
+    }
+  </script>
+</body>
+</html>
