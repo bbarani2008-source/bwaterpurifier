@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop Enrollment | Water Purifier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand"><img src="logo.png" alt="Water Purifier Logo"></a>
+    <nav>
+      <a href="index.html" class="">Home</a>
+      <a href="courses.html" class="">Courses</a>
+      <a href="manuals.html" class="">Manuals</a>
+      <a href="certification.html" class="">Certification</a>
+      <a href="contact.html" class="active">Enroll</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h1 class="section-title">Enroll in Hands-On Technician Training</h1>
+    <p class="section-sub">Register for an upcoming regional certification batch or request service partner credentials.</p>
+
+    <div class="card" style="max-width:640px;">
+      <form id="enrollForm" onsubmit="submitForm(event)">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" required placeholder="Enter your full name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="technician@example.com">
+        </div>
+        <div class="form-group">
+          <label for="track">Training Track</label>
+          <select id="track">
+            <option>Level 1: Certified Installer (Course 101)</option>
+            <option>Level 2: Maintenance Specialist (Course 201)</option>
+            <option>Level 3: Senior Systems Engineer (Course 301)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="notes">Experience / City</label>
+          <textarea id="notes" rows="3" placeholder="Tell us your city and prior RO/UV service experience"></textarea>
+        </div>
+        <button type="submit" class="btn">Complete Registration</button>
+      </form>
+      <div id="enrollMsg" class="alert alert-success"></div>
+    </div>
+  </main>
+  <footer>
+    <p><strong>Water Purifier Technician Training Academy</strong> &mdash; Pure Water, Pure Life.</p>
+    <p style="margin-top:6px;">Static HTML5 Training Portal &bull; No Database Required</p>
+  </footer>
+  <script>
+    function submitForm(e) {
+      e.preventDefault();
+      const name = document.getElementById('fullName').value;
+      const track = document.getElementById('track').value;
+      const msg = document.getElementById('enrollMsg');
+      msg.style.display = 'block';
+      msg.textContent = `Thank you, ${name}! Your seat request for "${track}" has been recorded locally.`;
+      document.getElementById('enrollForm').reset();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manuals &amp; Diagnostics | Water Purifier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand"><img src="logo.png" alt="Water Purifier Logo"></a>
+    <nav>
+      <a href="index.html" class="">Home</a>
+      <a href="courses.html" class="">Courses</a>
+      <a href="manuals.html" class="active">Manuals</a>
+      <a href="certification.html" class="">Certification</a>
+      <a href="contact.html" class="">Enroll</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h1 class="section-title">Field Troubleshooting Manual</h1>
+    <p class="section-sub">Quick-reference fault diagnosis table for Water Purifier RO/UV models.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Symptom / Fault</th>
+          <th>Probable Cause</th>
+          <th>Corrective Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Low Purified Water Flow</strong></td>
+          <td>Clogged sediment pre-filter or fouled RO membrane</td>
+          <td>Check input pressure; replace sediment filter or flush/replace RO membrane.</td>
+        </tr>
+        <tr>
+          <td><strong>High Output TDS Reading</strong></td>
+          <td>Damaged RO O-ring, ruptured membrane, or TDS bypass valve open</td>
+          <td>Inspect membrane brine seal and O-rings; recalibrate TDS controller.</td>
+        </tr>
+        <tr>
+          <td><strong>Booster Pump Not Running</strong></td>
+          <td>Tripped low-pressure switch (LPS), faulty SMPS adapter, or open circuit</td>
+          <td>Verify 24V DC output at SMPS; check feed water supply to LPS.</td>
+        </tr>
+        <tr>
+          <td><strong>Continuous Reject Water Drain</strong></td>
+          <td>Stuck solenoid valve (SV) or defective high-pressure switch (HPS)</td>
+          <td>Clean or replace 24V solenoid valve; test HPS cutoff when tank fills.</td>
+        </tr>
+        <tr>
+          <td><strong>UV Fault Indicator Blinking</strong></td>
+          <td>Burned-out UV lamp or loose ballast connector</td>
+          <td>Inspect 4-pin UV connector; replace UV lamp if past 8,000 operating hours.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 class="section-title">Target Water Quality Reference (TDS)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>TDS Range (ppm)</th>
+          <th>Classification</th>
+          <th>Technician Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>50 &ndash; 150 ppm</strong></td>
+          <td>Optimal Mineral Balance</td>
+          <td>Ideal drinking standard. Log reading on service checklist.</td>
+        </tr>
+        <tr>
+          <td><strong>150 &ndash; 250 ppm</strong></td>
+          <td>Acceptable (High Feed TDS)</td>
+          <td>Normal if raw feed water exceeds 1,200 ppm. Verify membrane rejection &gt; 90%.</td>
+        </tr>
+        <tr>
+          <td><strong>Above 250 ppm</strong></td>
+          <td>Action Required</td>
+          <td>Perform membrane flush; inspect seals or replace RO membrane.</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+  <footer>
+    <p><strong>Water Purifier Technician Training Academy</strong> &mdash; Pure Water, Pure Life.</p>
+    <p style="margin-top:6px;">Static HTML5 Training Portal &bull; No Database Required</p>
+  </footer>
+</body>
+</html>
