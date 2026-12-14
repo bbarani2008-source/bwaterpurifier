@@ -1,67 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5TV7VCDV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GLTEZ3TE6J');
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Workshop Enrollment | Water Purifier</title>
+  <title>Enroll in Training Workshops | Water Purifier</title>
+  <meta name="description" content="Register for hands-on Water Purifier technician training workshops or connect with our authorized service and B2B support network.">
+  <meta name="keywords" content="water purifier workshop registration, RO technician enrollment, authorized service partner">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5TV7VCDV"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <header>
-    <a href="index.html" class="brand"><img src="logo.png" alt="Water Purifier Logo"></a>
-    <nav>
-      <a href="index.html" class="">Home</a>
-      <a href="courses.html" class="">Courses</a>
-      <a href="manuals.html" class="">Manuals</a>
-      <a href="certification.html" class="">Certification</a>
-      <a href="contact.html" class="active">Enroll</a>
-    </nav>
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <img src="logo.png" alt="Water Purifier Horizontal Logo">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="courses.html" class="">Courses</a></li>
+          <li><a href="manuals.html" class="">Manuals</a></li>
+          <li><a href="certification.html" class="">Certification</a></li>
+          <li><a href="contact.html" class="active">Enroll</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <main class="container">
-    <h1 class="section-title">Enroll in Hands-On Technician Training</h1>
-    <p class="section-sub">Register for an upcoming regional certification batch or request service partner credentials.</p>
 
-    <div class="card" style="max-width:640px;">
-      <form id="enrollForm" onsubmit="submitForm(event)">
+  <main>
+    <h1 class="section-title">Workshop Enrollment &amp; Inquiries</h1>
+    <p class="section-subtitle">Reserve your seat for our upcoming hands-on batch or request a corporate/home TDS consultation.</p>
+
+    <div class="card" style="max-width: 640px;">
+      <form id="enrollForm" onsubmit="submitEnrollment(event)">
         <div class="form-group">
           <label for="fullName">Full Name</label>
           <input type="text" id="fullName" required placeholder="Enter your full name">
         </div>
+
         <div class="form-group">
           <label for="email">Email Address</label>
-          <input type="email" id="email" required placeholder="technician@example.com">
+          <input type="email" id="email" required placeholder="you@example.com">
         </div>
+
         <div class="form-group">
-          <label for="track">Training Track</label>
-          <select id="track">
-            <option>Level 1: Certified Installer (Course 101)</option>
-            <option>Level 2: Maintenance Specialist (Course 201)</option>
-            <option>Level 3: Senior Systems Engineer (Course 301)</option>
+          <label for="phone">Phone / WhatsApp Number</label>
+          <input type="tel" id="phone" required placeholder="+91 98765 43210">
+        </div>
+
+        <div class="form-group">
+          <label for="program">Select Program / Inquiry Type</label>
+          <select id="program">
+            <option value="Course 101">Course 101: Installation &amp; Plumbing Fundamentals</option>
+            <option value="Course 201">Course 201: 7-Stage Filter &amp; Membrane Servicing</option>
+            <option value="Course 301">Course 301: Smart Electronics &amp; Hydraulics</option>
+            <option value="Corporate Demo">Corporate / Office Hydration Demo</option>
+            <option value="Home TDS Check">Free Home Water TDS Checkup</option>
           </select>
         </div>
+
         <div class="form-group">
-          <label for="notes">Experience / City</label>
-          <textarea id="notes" rows="3" placeholder="Tell us your city and prior RO/UV service experience"></textarea>
+          <label for="notes">City &amp; Additional Notes</label>
+          <textarea id="notes" rows="3" placeholder="Tell us your city or preferred batch timing..."></textarea>
         </div>
-        <button type="submit" class="btn">Complete Registration</button>
+
+        <button type="submit" class="btn">Confirm Registration</button>
       </form>
-      <div id="enrollMsg" class="alert alert-success"></div>
+
+      <div id="enrollConfirmation" class="result-box"></div>
     </div>
   </main>
-  <footer>
-    <p><strong>Water Purifier Technician Training Academy</strong> &mdash; Pure Water, Pure Life.</p>
-    <p style="margin-top:6px;">Static HTML5 Training Portal &bull; No Database Required</p>
-  </footer>
+
   <script>
-    function submitForm(e) {
-      e.preventDefault();
-      const name = document.getElementById('fullName').value;
-      const track = document.getElementById('track').value;
-      const msg = document.getElementById('enrollMsg');
-      msg.style.display = 'block';
-      msg.textContent = `Thank you, ${name}! Your seat request for "${track}" has been recorded locally.`;
-      document.getElementById('enrollForm').reset();
+    function submitEnrollment(event) {
+      event.preventDefault();
+      const name = document.getElementById("fullName").value;
+      const program = document.getElementById("program").value;
+      const box = document.getElementById("enrollConfirmation");
+      box.style.display = "block";
+      box.innerHTML = "Thank you, " + name + "! Your registration for <strong>" + program + "</strong> has been recorded. Our training coordinator will reach out shortly.";
+      if (typeof gtag === "function") {
+        gtag("event", "close_convert_lead", {
+          event_category: "Workshop Enrollment",
+          event_label: program
+        });
+      }
+      document.getElementById("enrollForm").reset();
     }
   </script>
+
+  <footer>
+    <p>&copy; 2026 Water Purifier Technician Training Academy &bull; Pure Water, Pure Life.</p>
+  </footer>
 </body>
 </html>

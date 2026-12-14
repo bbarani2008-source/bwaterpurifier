@@ -1,89 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5TV7VCDV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GLTEZ3TE6J');
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Certification Quiz | Water Purifier</title>
+  <title>Technician Certification Quiz | Water Purifier</title>
+  <meta name="description" content="Test your RO/UV diagnostics and 7-stage filtration knowledge with our free online Water Purifier Technician Certification self-assessment quiz.">
+  <meta name="keywords" content="water purifier technician quiz, RO service certification test, water treatment assessment">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5TV7VCDV"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <header>
-    <a href="index.html" class="brand"><img src="logo.png" alt="Water Purifier Logo"></a>
-    <nav>
-      <a href="index.html" class="">Home</a>
-      <a href="courses.html" class="">Courses</a>
-      <a href="manuals.html" class="">Manuals</a>
-      <a href="certification.html" class="active">Certification</a>
-      <a href="contact.html" class="">Enroll</a>
-    </nav>
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <img src="logo.png" alt="Water Purifier Horizontal Logo">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="courses.html" class="">Courses</a></li>
+          <li><a href="manuals.html" class="">Manuals</a></li>
+          <li><a href="certification.html" class="active">Certification</a></li>
+          <li><a href="contact.html" class="">Enroll</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <main class="container">
-    <h1 class="section-title">Technician Self-Assessment Quiz</h1>
-    <p class="section-sub">Score 4 out of 5 or higher to pass the practice certification check (runs 100% locally in your browser).</p>
+
+  <main>
+    <h1 class="section-title">Technician Certification Self-Assessment</h1>
+    <p class="section-subtitle">Answer all 5 diagnostic questions below to check your readiness for field certification.</p>
 
     <form id="quizForm">
-      <div class="quiz-q">
-        <p>1. Which filter stage removes large suspended particles like rust, sand, and silt first?</p>
-        <label><input type="radio" name="q1" value="a"> Post-Carbon Filter</label>
-        <label><input type="radio" name="q1" value="b"> Sediment Pre-Filter</label>
-        <label><input type="radio" name="q1" value="c"> Alkaline Mineralizer</label>
+      <div class="quiz-question">
+        <p>1. What is the ideal target TDS range (in ppm) for mineral-balanced purified drinking water?</p>
+        <label><input type="radio" name="q1" value="0"> 0 – 10 ppm</label>
+        <label><input type="radio" name="q1" value="1"> 50 – 150 ppm</label>
+        <label><input type="radio" name="q1" value="0"> 400 – 600 ppm</label>
       </div>
 
-      <div class="quiz-q">
-        <p>2. What is the ideal target TDS range (in ppm) for balanced, great-tasting drinking water?</p>
-        <label><input type="radio" name="q2" value="a"> 50 &ndash; 150 ppm</label>
-        <label><input type="radio" name="q2" value="b"> 450 &ndash; 600 ppm</label>
-        <label><input type="radio" name="q2" value="c"> 800 &ndash; 1,000 ppm</label>
+      <div class="quiz-question">
+        <p>2. Which filtration stage is primarily responsible for neutralizing 99.9% of bacteria and viruses without chemicals?</p>
+        <label><input type="radio" name="q2" value="0"> Sediment Pre-Filter</label>
+        <label><input type="radio" name="q2" value="1"> UV Sterilization Chamber</label>
+        <label><input type="radio" name="q2" value="0"> Alkaline Mineralizer</label>
       </div>
 
-      <div class="quiz-q">
-        <p>3. What component stops reject water from flowing to the drain when the purifier turns off?</p>
-        <label><input type="radio" name="q3" value="a"> Sediment Housing</label>
-        <label><input type="radio" name="q3" value="b"> Solenoid Valve (SV)</label>
-        <label><input type="radio" name="q3" value="c"> Quartz Sleeve</label>
+      <div class="quiz-question">
+        <p>3. Replacing which component on schedule helps extend main RO membrane life by up to 40%?</p>
+        <label><input type="radio" name="q3" value="1"> Sediment &amp; Pre-Carbon Filters</label>
+        <label><input type="radio" name="q3" value="0"> Outer Plastic Housing</label>
+        <label><input type="radio" name="q3" value="0"> Dispensing Faucet</label>
       </div>
 
-      <div class="quiz-q">
-        <p>4. What is the most common cause of a sudden spike in purified output TDS?</p>
-        <label><input type="radio" name="q4" value="a"> Unplugged UV LED</label>
-        <label><input type="radio" name="q4" value="b"> Damaged RO membrane O-ring or ruptured membrane</label>
-        <label><input type="radio" name="q4" value="c"> Clean pre-filter</label>
+      <div class="quiz-question">
+        <p>4. If an RO booster pump runs continuously even when the storage tank is full, which part is most likely faulty?</p>
+        <label><input type="radio" name="q4" value="0"> Post-Carbon Filter</label>
+        <label><input type="radio" name="q4" value="1"> High-Pressure Switch (HPS) or Non-Return Valve (NRV)</label>
+        <label><input type="radio" name="q4" value="0"> Drain Flow Restrictor</label>
       </div>
 
-      <div class="quiz-q">
-        <p>5. Why does the system run an automated membrane flush cycle?</p>
-        <label><input type="radio" name="q5" value="a"> To heat the storage tank</label>
-        <label><input type="radio" name="q5" value="b"> To clear mineral scale buildup and extend RO membrane life</label>
-        <label><input type="radio" name="q5" value="c"> To increase chlorine levels</label>
+      <div class="quiz-question">
+        <p>5. What does a sudden spike in output TDS reading typically indicate?</p>
+        <label><input type="radio" name="q5" value="1"> Compromised RO membrane or damaged O-ring seal</label>
+        <label><input type="radio" name="q5" value="0"> Normal morning startup</label>
+        <label><input type="radio" name="q5" value="0"> Low room temperature</label>
       </div>
 
       <button type="button" class="btn" onclick="gradeQuiz()">Submit Assessment</button>
     </form>
 
-    <div id="quizResult" class="alert"></div>
+    <div id="quizResult" class="result-box"></div>
   </main>
-  <footer>
-    <p><strong>Water Purifier Technician Training Academy</strong> &mdash; Pure Water, Pure Life.</p>
-    <p style="margin-top:6px;">Static HTML5 Training Portal &bull; No Database Required</p>
-  </footer>
+
   <script>
     function gradeQuiz() {
-      const answers = { q1: 'b', q2: 'a', q3: 'b', q4: 'b', q5: 'b' };
       let score = 0;
-      for (let key in answers) {
-        const selected = document.querySelector(`input[name="${key}"]:checked`);
-        if (selected && selected.value === answers[key]) score++;
+      for (let i = 1; i <= 5; i++) {
+        const selected = document.querySelector('input[name="q' + i + '"]:checked');
+        if (selected && selected.value === "1") {
+          score++;
+        }
       }
-      const box = document.getElementById('quizResult');
-      box.style.display = 'block';
+      const box = document.getElementById("quizResult");
+      box.style.display = "block";
       if (score >= 4) {
-        box.className = 'alert alert-success';
-        box.textContent = `Congratulations! You scored ${score}/5 and passed the Water Purifier Technician Practice Assessment.`;
+        box.innerHTML = "Score: " + score + "/5 — Passed! You are ready to enroll for your official Water Purifier Technician Certification.";
       } else {
-        box.className = 'alert alert-warn';
-        box.textContent = `You scored ${score}/5. Review the Manuals page and try again (4/5 required to pass).`;
+        box.innerHTML = "Score: " + score + "/5 — Review the Service Manuals page and try again to achieve 4/5 or higher.";
+      }
+      if (typeof gtag === "function") {
+        gtag("event", "qualify_lead", {
+          event_category: "Certification Quiz",
+          value: score
+        });
       }
     }
   </script>
+
+  <footer>
+    <p>&copy; 2026 Water Purifier Technician Training Academy &bull; Pure Water, Pure Life.</p>
+  </footer>
 </body>
 </html>

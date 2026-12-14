@@ -1,93 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5TV7VCDV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GLTEZ3TE6J');
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Manuals &amp; Diagnostics | Water Purifier</title>
+  <title>Service Manuals &amp; TDS Reference | Water Purifier</title>
+  <meta name="description" content="Quick-reference RO/UV technician troubleshooting guide for low water flow, high TDS readings, pump noise, and target drinking water TDS standards.">
+  <meta name="keywords" content="water purifier troubleshooting manual, RO low flow fix, TDS water quality chart, UV lamp replacement guide">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5TV7VCDV"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <header>
-    <a href="index.html" class="brand"><img src="logo.png" alt="Water Purifier Logo"></a>
-    <nav>
-      <a href="index.html" class="">Home</a>
-      <a href="courses.html" class="">Courses</a>
-      <a href="manuals.html" class="active">Manuals</a>
-      <a href="certification.html" class="">Certification</a>
-      <a href="contact.html" class="">Enroll</a>
-    </nav>
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <img src="logo.png" alt="Water Purifier Horizontal Logo">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="courses.html" class="">Courses</a></li>
+          <li><a href="manuals.html" class="active">Manuals</a></li>
+          <li><a href="certification.html" class="">Certification</a></li>
+          <li><a href="contact.html" class="">Enroll</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <main class="container">
-    <h1 class="section-title">Field Troubleshooting Manual</h1>
-    <p class="section-sub">Quick-reference fault diagnosis table for Water Purifier RO/UV models.</p>
+
+  <main>
+    <h1 class="section-title">RO / UV Technician Troubleshooting Manual</h1>
+    <p class="section-subtitle">Quick-reference diagnostic table for common field service issues.</p>
+
     <table>
       <thead>
         <tr>
-          <th>Symptom / Fault</th>
-          <th>Probable Cause</th>
+          <th>Symptom</th>
+          <th>Probable Root Cause</th>
           <th>Corrective Action</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td><strong>Low Purified Water Flow</strong></td>
-          <td>Clogged sediment pre-filter or fouled RO membrane</td>
-          <td>Check input pressure; replace sediment filter or flush/replace RO membrane.</td>
+          <td>Clogged sediment pre-filter, fouled RO membrane, or weak booster pump pressure.</td>
+          <td>Replace sediment/carbon pre-filters, check pump output (70–80 PSI), and flush or replace RO membrane.</td>
         </tr>
         <tr>
           <td><strong>High Output TDS Reading</strong></td>
-          <td>Damaged RO O-ring, ruptured membrane, or TDS bypass valve open</td>
-          <td>Inspect membrane brine seal and O-rings; recalibrate TDS controller.</td>
+          <td>Damaged RO membrane O-ring, exhausted membrane, or misadjusted TDS controller.</td>
+          <td>Inspect membrane housing seals, recalibrate TDS valve, and test permeate vs. reject ratio.</td>
         </tr>
         <tr>
-          <td><strong>Booster Pump Not Running</strong></td>
-          <td>Tripped low-pressure switch (LPS), faulty SMPS adapter, or open circuit</td>
-          <td>Verify 24V DC output at SMPS; check feed water supply to LPS.</td>
+          <td><strong>Pump Runs Continuously</strong></td>
+          <td>Faulty high-pressure switch (HPS), leaking non-return valve (NRV), or low feed pressure.</td>
+          <td>Test NRV backflow, inspect float/HPS continuity, and verify inlet water supply pressure.</td>
         </tr>
         <tr>
-          <td><strong>Continuous Reject Water Drain</strong></td>
-          <td>Stuck solenoid valve (SV) or defective high-pressure switch (HPS)</td>
-          <td>Clean or replace 24V solenoid valve; test HPS cutoff when tank fills.</td>
-        </tr>
-        <tr>
-          <td><strong>UV Fault Indicator Blinking</strong></td>
-          <td>Burned-out UV lamp or loose ballast connector</td>
-          <td>Inspect 4-pin UV connector; replace UV lamp if past 8,000 operating hours.</td>
+          <td><strong>Unusual Taste or Odor</strong></td>
+          <td>Exhausted post-carbon filter or stagnant water in storage tank.</td>
+          <td>Sanitize storage tank with food-grade solution, flush 2 full cycles, and replace post-carbon block.</td>
         </tr>
       </tbody>
     </table>
 
-    <h2 class="section-title">Target Water Quality Reference (TDS)</h2>
+    <h2 class="section-title">Target Drinking Water TDS Reference Chart</h2>
+    <p class="section-subtitle">Use calibrated digital TDS meters to verify water quality after every service visit.</p>
+
     <table>
       <thead>
         <tr>
           <th>TDS Range (ppm)</th>
-          <th>Classification</th>
-          <th>Technician Action</th>
+          <th>Water Quality Classification</th>
+          <th>Technician Recommendation</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>50 &ndash; 150 ppm</strong></td>
-          <td>Optimal Mineral Balance</td>
-          <td>Ideal drinking standard. Log reading on service checklist.</td>
+          <td><strong>50 – 150 ppm</strong></td>
+          <td>Ideal Mineral-Balanced Drinking Water</td>
+          <td>Optimal range. Retains essential calcium &amp; magnesium with crisp taste.</td>
         </tr>
         <tr>
-          <td><strong>150 &ndash; 250 ppm</strong></td>
-          <td>Acceptable (High Feed TDS)</td>
-          <td>Normal if raw feed water exceeds 1,200 ppm. Verify membrane rejection &gt; 90%.</td>
+          <td><strong>150 – 300 ppm</strong></td>
+          <td>Acceptable / Moderate Mineral Content</td>
+          <td>Safe for daily use; inspect RO rejection rate if input TDS is below 600 ppm.</td>
         </tr>
         <tr>
-          <td><strong>Above 250 ppm</strong></td>
-          <td>Action Required</td>
-          <td>Perform membrane flush; inspect seals or replace RO membrane.</td>
+          <td><strong>300 – 500 ppm</strong></td>
+          <td>High Dissolved Solids</td>
+          <td>Service required. Check RO membrane integrity and TDS blending valve.</td>
+        </tr>
+        <tr>
+          <td><strong>Above 500 ppm</strong></td>
+          <td>Not Recommended for Drinking</td>
+          <td>Immediate RO membrane replacement and full 7-stage system inspection needed.</td>
         </tr>
       </tbody>
     </table>
   </main>
+
   <footer>
-    <p><strong>Water Purifier Technician Training Academy</strong> &mdash; Pure Water, Pure Life.</p>
-    <p style="margin-top:6px;">Static HTML5 Training Portal &bull; No Database Required</p>
+    <p>&copy; 2026 Water Purifier Technician Training Academy &bull; Pure Water, Pure Life.</p>
   </footer>
 </body>
 </html>
